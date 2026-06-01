@@ -87,18 +87,3 @@ rice_disease_app/
 ├── .gitignore
 └── README.md
 ```
-
----
-
-## 🌐 نشر التطبيق على الإنترنت (مجاناً)
-
-### Streamlit Cloud (الأسهل)
-1. ارفع المشروع على GitHub (بدون `best.pt` — كبير جداً)
-2. اذهب إلى [share.streamlit.io](https://share.streamlit.io)
-3. اختر الـ repo وملف `app.py`
-4. ارفع `best.pt` عبر Streamlit Secrets أو استضافة خارجية
-
----
-
-## 📜 الرخصة
-البيانات: CC BY 4.0 — [Roboflow Universe](https://universe.roboflow.com/rice-disease-f5b7p/rice-disease-3k7wz)
