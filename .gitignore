@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.env
+runs/
+.DS_Store
+
+# النموذج — حمّله منفصل (كبير جداً لـ git)
+best.pt
+last.pt
+
+# بيانات التدريب
+data/
+train/
+valid/
+test/

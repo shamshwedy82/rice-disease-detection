@@ -1,0 +1,13 @@
+train: "/content/drive/MyDrive/computer vision/train/images"
+val: "/content/drive/MyDrive/computer vision/valid/images"
+test: "/content/drive/MyDrive/computer vision/test/images"
+
+nc: 4
+names: ['Bacterial Blight', 'Rice Blast', 'Sheath Blight', 'Tungro']
+
+roboflow:
+  workspace: rice-disease-f5b7p
+  project: rice-disease-3k7wz
+  version: 13
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/rice-disease-f5b7p/rice-disease-3k7wz/dataset/13
